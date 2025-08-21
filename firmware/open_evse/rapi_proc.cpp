@@ -71,6 +71,39 @@ uint8_t htou8(const char *s)
   return u;
 }
 
+
+// convert decimal string to int32_t
+int32_t dtoi32(const char *s) {
+  if (!s) return 0;
+
+  while (*s == ' ' || *s == '\t') s++; // Skip leading spaces
+
+  int neg = 0;
+  if (*s == '-') neg = 1, s++;
+  else if (*s == '+') s++;
+
+  if (*s < '0' || *s > '9') return 0; // Must start with digit
+
+  int32_t r = 0;
+  while (*s >= '0' && *s <= '9') {
+    int d = *s++ - '0';
+
+    // Overflow / underflow check
+    if (neg) {
+      if (r < (INT32_MIN + d) / 10) return 0;
+      r = r * 10 - d;
+    } else {
+      if (r > (INT32_MAX - d) / 10) return 0;
+      r = r * 10 + d;
+    }
+  }
+
+  // Reject trailing non-digit characters
+  if (*s != '\0') return 0;
+
+  return r;
+}
+
 // convert decimal string to uint32_t
 uint32_t dtou32(const char *s)
 {
@@ -439,8 +472,8 @@ int EvseRapiProcessor::processCmd()
 #ifdef AMMETER
     case 'A':
       if (tokenCnt == 3) {
-	g_EvseController.SetCurrentScaleFactor(dtou32(tokens[1]));
-	g_EvseController.SetAmmeterCurrentOffset(dtou32(tokens[2]));
+	g_EvseController.SetCurrentScaleFactor(dtoi32(tokens[1]));
+	g_EvseController.SetAmmeterCurrentOffset(dtoi32(tokens[2]));
 	rc = 0;
       }
       break;
@@ -533,9 +566,12 @@ int EvseRapiProcessor::processCmd()
 #ifdef VOLTMETER
     case 'M':
       if (tokenCnt == 3) {
-        g_EvseController.SetVoltmeter(dtou32(tokens[1]),dtou32(tokens[2]));
-	rc = 0;
+        g_EvseController.SetVoltmeter(dtou32(tokens[1]),dtoi32(tokens[2]));
+        //sprintf(buffer,"OK");
+        //bufCnt = 1; // flag response text output
+	      rc = 0;
       }
+      //else rc = 1; //Invalid number of tokens
       break;
 #endif // VOLTMETER
 #ifdef DELAYTIMER     

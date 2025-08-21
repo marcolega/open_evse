@@ -1,0 +1,272 @@
+[
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\CDC.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\CDC.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\CDC.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\CDC.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\HardwareSerial.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\HardwareSerial.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\HardwareSerial0.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial0.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial0.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\HardwareSerial0.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\HardwareSerial1.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial1.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial1.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\HardwareSerial1.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\HardwareSerial2.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial2.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial2.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\HardwareSerial2.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\HardwareSerial3.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial3.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial3.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\HardwareSerial3.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\IPAddress.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\IPAddress.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\IPAddress.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\IPAddress.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\PluggableUSB.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\PluggableUSB.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\PluggableUSB.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\PluggableUSB.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\Print.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\Print.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\Print.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\Print.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\Stream.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\Stream.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\Stream.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\Stream.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\Tone.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\Tone.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\Tone.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\Tone.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\USBCore.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\USBCore.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\USBCore.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\USBCore.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\WInterrupts.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\WInterrupts.c",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\WInterrupts.c",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\WInterrupts.c.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\WMath.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\WMath.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\WMath.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\WMath.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\WString.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\WString.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\WString.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\WString.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\abi.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\abi.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\abi.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\abi.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\hooks.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\hooks.c",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\hooks.c",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\hooks.c.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\main.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\main.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\main.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\main.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\new.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\new.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\new.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\new.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\wiring.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring.c",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring.c",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\wiring.c.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\wiring_analog.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_analog.c",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_analog.c",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\wiring_analog.c.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\wiring_digital.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_digital.c",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_digital.c",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\wiring_digital.c.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -x assembler-with-cpp -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard -c -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\wiring_pulse.S.o C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_pulse.S",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_pulse.S",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\wiring_pulse.S.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\wiring_pulse.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_pulse.c",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_pulse.c",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\wiring_pulse.c.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\openevse_eu_ML\\FrameworkArduino\\wiring_shift.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_shift.c",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "C:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_shift.c",
+        "output": ".pio\\build\\openevse_eu_ML\\FrameworkArduino\\wiring_shift.c.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\Adafruit_TMP007.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\Adafruit_TMP007.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\Adafruit_TMP007.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\Adafruit_TMP007.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\AutoCurrentCapacityController.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\AutoCurrentCapacityController.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\AutoCurrentCapacityController.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\AutoCurrentCapacityController.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\EnergyMeter.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\EnergyMeter.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\EnergyMeter.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\EnergyMeter.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\Gfi.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\Gfi.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\Gfi.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\Gfi.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\I2CIO.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\I2CIO.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\I2CIO.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\I2CIO.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\J1772EvseController.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\J1772EvseController.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\J1772EvseController.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\J1772EvseController.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\J1772Pilot.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\J1772Pilot.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\J1772Pilot.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\J1772Pilot.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\LCD.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\LCD.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\LCD.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\LCD.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\LiquidCrystal_I2C.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\LiquidCrystal_I2C.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\LiquidCrystal_I2C.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\LiquidCrystal_I2C.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\LiquidTWI2.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\LiquidTWI2.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\LiquidTWI2.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\LiquidTWI2.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\MCP9808.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\MCP9808.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\MCP9808.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\MCP9808.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\MennekesLock.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\MennekesLock.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\MennekesLock.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\MennekesLock.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\RTClib.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\RTClib.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\RTClib.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\RTClib.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\Wire.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\Wire.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\Wire.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\Wire.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\avrstuff.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\avrstuff.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\avrstuff.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\avrstuff.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\main.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\main.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\main.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\main.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\open_evse.ino.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\open_evse.ino.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\open_evse.ino.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\open_evse.ino.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\rapi_proc.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\rapi_proc.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\rapi_proc.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\rapi_proc.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\openevse_eu_ML\\src\\strings.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\strings.cpp",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\strings.cpp",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\strings.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\marfy2\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\openevse_eu_ML\\src\\twi.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -Wall -ffunction-sections -fdata-sections -flto -mmcu=atmega328p -DPLATFORMIO=60118 -DARDUINO_ARCH_AVR -DAVR_OPENEVSE -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -DOEV6 -DRELAY_PWM -DSHOW_DISABLED_TESTS -DAMMETER -DRAPI -DRAPI_SERIAL -DRAPI_WF -DRAPI_BTN -DMENNEKES_LOCK -DHEARTBEAT_SUPERVISION -DNO_AUTOSVCLEVEL -DPERIODIC_LCD_REFRESH_MS=120000UL -DDEFAULT_CURRENT_CAPACITY_L2=32 -DMAX_CURRENT_CAPACITY_L2=32 -DOVERCURRENT_THRESHOLD=5 -DOVERCURRENT_TIMEOUT=10000UL -DDEFAULT_SERVICE_LEVEL=2 -DENABLE_CGMI -DMV_FOR_L2=220000L -DVOLTMETER -DVOLTMETER_PIN=7 -DDEFAULT_VOLT_OFFSET=-303349 -DDEFAULT_VOLT_SCALE_FACTOR=593 -DVOLTMETER_POLL_INTERVAL=35 -DVERSION=\\\"8.2.3.ML\\\" -Ifirmware\\open_evse -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\marfy2\\.platformio\\packages\\framework-arduino-avr\\variants\\standard firmware\\open_evse\\twi.c",
+        "directory": "C:\\Users\\marfy2\\Documents\\GIT\\open_evse",
+        "file": "firmware\\open_evse\\twi.c",
+        "output": ".pio\\build\\openevse_eu_ML\\src\\twi.c.o"
+    }
+]

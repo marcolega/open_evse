@@ -169,6 +169,15 @@ extern AutoCurrentCapacityController g_ACCController;
 #define DEFAULT_VOLT_OFFSET (12018)     // calibrated for lincomatic's OEII
 #endif // OPENEVSE_2
 
+#ifdef OPENEVSE_ML
+#define VOLTMETER
+#define VOLTMETER_POLL_INTERVAL (35)  // 35 ms is just a bit longer than 1.5 cycles at 50 Hz
+#define VOLTMETER_ZERO_DEBOUNCE_INTERVAL 5 // Once we detect a zero-crossing, we should not look for one for another quarter cycle or so. 1/4 // cycle at 50 Hz is 5 ms.
+#define DEFAULT_VOLT_SCALE_FACTOR (838)
+#define DEFAULT_VOLT_OFFSET (0)
+#define VOLTMETER_PIN 7               // analog AC Line voltage voltmeter pin ADCx
+#endif // OPENEVSE_ML
+
 // GFI support
 #define GFI
 
@@ -463,10 +472,14 @@ extern AutoCurrentCapacityController g_ACCController;
 #define CURRENT_PIN 0 // analog current reading pin ADCx
 #define PILOT_PIN 1 // analog pilot voltage reading pin ADCx
 #define PP_PIN 2 // PP_READ - ADC2
+
+
 #ifdef VOLTMETER
 // N.B. Note, ADC2 is already used as PP_PIN so beware of potential clashes
 // voltmeter pin is ADC2 on OPENEVSE_2
+#ifndef VOLTMETER_PIN
 #define VOLTMETER_PIN 2 // analog AC Line voltage voltmeter pin ADCx
+#endif // VOLTMETER_PIN
 #endif // VOLTMETER
 #ifdef OPENEVSE_2
 // This pin must match the last write to CHARGING_PIN, modulo a delay. If
@@ -479,7 +492,6 @@ extern AutoCurrentCapacityController g_ACCController;
 #define CHARGING_REG &PIND // OpenEVSE II has just one relay pin.
 #define CHARGING_IDX 7 // OpenEVSE II has just one relay pin.
 #else // !OPENEVSE_2
-
  // TEST PIN 1 for L1/L2, ground and stuck relay
 #define ACLINE1_REG &PIND
 #define ACLINE1_IDX 3

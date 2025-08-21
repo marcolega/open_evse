@@ -274,7 +274,13 @@ class J1772EVSEController {
 #endif // AMMETER
 #ifdef VOLTMETER
   uint16_t m_VoltScaleFactor;
-  uint32_t m_VoltOffset;
+  int32_t m_VoltOffset;
+  #ifdef OPENEVSE_ML
+  int32_t mW_ActivePower; // mW
+  int32_t m_ActiveCurrent; // mA
+  uint16_t VoltOffset=511; //LSB
+  uint16_t CurrOffset=512; //LSB
+  #endif
 #endif // VOLTMETER
   uint32_t m_Voltage; // mV
 
@@ -452,8 +458,8 @@ int GetHearbeatTrigger();
 
 #ifdef VOLTMETER
   uint16_t GetVoltScaleFactor() { return m_VoltScaleFactor; }
-  uint32_t GetVoltOffset() { return m_VoltOffset; }
-  void SetVoltmeter(uint16_t scale,uint32_t offset);
+  int32_t GetVoltOffset() { return m_VoltOffset; }
+  void SetVoltmeter(uint16_t scale,int32_t offset);
   uint32_t ReadVoltmeter();
 #endif // VOLTMETER
 #ifdef AMMETER
@@ -583,6 +589,10 @@ int GetHearbeatTrigger();
   void SetMV(uint32_t mv) { m_Voltage = mv; }
 #endif
   int32_t GetVoltage() { return m_Voltage; }
+#ifdef OPENEVSE_ML
+  int32_t GetPower() { return mW_ActivePower; }
+#endif
+
 #ifdef MENNEKES_LOCK
   void SetMennekesManual() { m_wVFlags |= ECVF_MENNEKES_MANUAL; }
   void ClrMennekesManual() { m_wVFlags &= ~ECVF_MENNEKES_MANUAL; }

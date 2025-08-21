@@ -61,7 +61,7 @@ void J1772EVSEController::readAmmeter()
 
   unsigned long sum = 0;
   uint8_t zero_crossings = 0;
-  unsigned long last_zero_crossing_time = 0, now_ms;
+  unsigned long last_zero_crossing_time =0, now_ms;
   uint8_t is_first_sample = 1;
   uint16_t last_sample;
   unsigned int sample_count = 0;
@@ -75,8 +75,8 @@ void J1772EVSEController::readAmmeter()
       // It's possible that a little noise near zero could cause a two-sample
       // inversion.
       if ((now_ms - last_zero_crossing_time) > CURRENT_ZERO_DEBOUNCE_INTERVAL) {
-        zero_crossings++;
         last_zero_crossing_time = now_ms;
+        zero_crossings++;
       }
     }
     is_first_sample = 0;
@@ -94,7 +94,7 @@ void J1772EVSEController::readAmmeter()
       // The answer is the square root of the mean of the squares.
       // But additionally, that value must be scaled to a real current value.
       // we will do that elsewhere
-      m_AmmeterReading = ulong_sqrt(sum / sample_count);
+        m_AmmeterReading = ulong_sqrt(sum / sample_count); // mA
       return;
     }
   }
@@ -125,9 +125,9 @@ uint32_t MovingAverage(uint32_t samp)
 // to save memory
 // instead of doing a real moving average we just do a non-overlapping
 // sliding window and output a value every MA_PTS
-uint32_t MovingAverage(uint32_t samp)
+int32_t MovingAverage(int32_t samp)
 {
-  static uint32_t tot = 0;
+  static int32_t tot = 0;
   static int8_t curidx = 0;
   
   if (curidx == 0) {
@@ -140,7 +140,8 @@ uint32_t MovingAverage(uint32_t samp)
     curidx = 0;
     return tot >> MA_BITS; // tot / MA_PTS
   }
-  return 0xffffffff;
+  //return 0xffffffff;
+  return 0x7fffffff;
 }
 
 #endif // AMMETER
@@ -1808,22 +1809,34 @@ if (TempChkEnabled()) {
   ReadVoltmeter();
 #endif // VOLTMETER
 #ifdef AMMETER
-  if (((m_EvseState == EVSE_STATE_C) && (m_CurrentScaleFactor > 0))
+  //if (((m_EvseState == EVSE_STATE_C) && (m_CurrentScaleFactor > 0))
+  if ((m_EvseState == EVSE_STATE_C)
 #ifdef ECVF_AMMETER_CAL  
       || AmmeterCalEnabled()
 #endif
       ) {
     
 #ifndef FAKE_CHARGING_CURRENT
+    #ifndef OPENEVSE_ML
     readAmmeter();
     uint32_t ma = MovingAverage(m_AmmeterReading);
-    if (ma != 0xffffffff) {
+    if (ma != 0x7fffffff) {
       m_ChargingCurrent = ma * m_CurrentScaleFactor - m_AmmeterCurrentOffset;  // subtract it
       if (m_ChargingCurrent < 0) {
-	m_ChargingCurrent = 0;
+	      m_ChargingCurrent = 0;
       }
       g_OBD.SetAmmeterDirty(1);
     }
+    #else
+    int32_t ma = MovingAverage(m_ActiveCurrent);
+    if (ma != 0x7fffffff) {
+      m_ChargingCurrent = ma; 
+      //if (m_ChargingCurrent < 0) {
+	    //  m_ChargingCurrent = 0;
+      //}
+      g_OBD.SetAmmeterDirty(1);
+    }
+    #endif // OPENEVSE_ML
 #endif // !FAKE_CHARGING_CURRENT
   }
 
@@ -2248,7 +2261,7 @@ unsigned long J1772EVSEController::GetResetMs()
 
 
 #ifdef VOLTMETER
-void J1772EVSEController::SetVoltmeter(uint16_t scale,uint32_t offset)
+void J1772EVSEController::SetVoltmeter(uint16_t scale,int32_t offset)
 {
   m_VoltScaleFactor = scale;
   eeprom_write_word((uint16_t*)EOFS_VOLT_SCALE_FACTOR,scale);
@@ -2258,13 +2271,96 @@ void J1772EVSEController::SetVoltmeter(uint16_t scale,uint32_t offset)
 
 uint32_t J1772EVSEController::ReadVoltmeter()
 {
-  unsigned int peak = 0;
-  for(uint32_t start_time = millis(); (millis() - start_time) < VOLTMETER_POLL_INTERVAL; ) {
-    unsigned int val = adcVoltMeter.read();
-    if (val > peak) peak = val;
-  }
-  m_Voltage = ((uint32_t)peak) * ((uint32_t)m_VoltScaleFactor) + m_VoltOffset;
-  return m_Voltage;
+  #ifdef OPENEVSE_ML
+    if (m_EvseState == EVSE_STATE_C) {  // we are in charging state
+      WDT_RESET();
+      unsigned long sum = 0;
+      signed long long sum_power = 0;
+      uint8_t zero_crossings = 0;
+      unsigned long last_zero_crossing_time = 0, now_ms;
+      uint8_t is_first_sample = 1;
+      uint16_t last_sample;
+      unsigned int sample_count = 0;
+      signed long sample_volt = 0, sample_current = 0;
+      for(unsigned long start = millis(); ((now_ms = millis()) - start) < VOLTMETER_POLL_INTERVAL; ) {
+        // the A/d is 0 to 1023.
+        uint16_t sample = adcVoltMeter.read();
+        uint16_t sample_curr = adcCurrent.read();
+        // If this isn't the first sample, and if the sign of the value differs from the
+        // sign of the previous value, then count that as a zero crossing.
+        if (!is_first_sample && ((last_sample > VoltOffset) != (sample > VoltOffset))) {
+          // Once we've seen a zero crossing, don't look for one for a little bit.
+          // It's possible that a little noise near zero could cause a two-sample
+          // inversion.
+          if ((now_ms - last_zero_crossing_time) > VOLTMETER_ZERO_DEBOUNCE_INTERVAL) {
+            last_zero_crossing_time = now_ms;
+            zero_crossings++;
+          }
+        }
+        is_first_sample = 0;
+        last_sample = sample;
+        switch(zero_crossings) {
+          case 0:
+            continue; // Still waiting to start sampling
+          case 1:
+          case 2:
+            // Gather the sum-of-the-squares and count how many samples we've collected.
+            sample_volt = (long)sample - VoltOffset;
+            sample_current = (long)sample_curr - CurrOffset;
+            sum += (unsigned long)(sample_volt*sample_volt);
+            sum_power += (long)(sample_volt*m_VoltScaleFactor + m_VoltOffset) * (long)(sample_current*m_CurrentScaleFactor - m_AmmeterCurrentOffset);
+            sample_count++;
+            continue;
+          case 3:
+            // The answer is the square root of the mean of the squares.
+            if (sample_count != 0) {
+              m_Voltage = (uint32_t)(ulong_sqrt(sum/sample_count))*m_VoltScaleFactor + m_VoltOffset;
+              m_ActiveCurrent = (int32_t)((sum_power/sample_count+(m_Voltage>>1))/m_Voltage);
+              if (m_ActiveCurrent > -100 && m_ActiveCurrent < 10) {
+                mW_ActivePower = 0;
+                m_ActiveCurrent = 0;
+              } else {
+                mW_ActivePower = (int32_t)((sum_power/sample_count+500)/1000);
+              }
+            } else {
+              m_Voltage = 0;
+              mW_ActivePower = 0;
+              m_ActiveCurrent = 0;
+            }
+            return m_Voltage;
+        }
+      }
+      // ran out of time. Assume that it's simply not oscillating any.
+      m_Voltage = 0;
+      mW_ActivePower = 0;
+      m_ActiveCurrent = 0;
+      WDT_RESET();
+    }
+    else {  // if we are not in charging state, we need to subtract the offset
+      uint32_t mean = 0, mean_c = 0;
+      uint32_t n_samples = 0;
+      for(uint32_t start_time = millis(); (millis() - start_time) < VOLTMETER_POLL_INTERVAL; ) {
+        unsigned int val = adcVoltMeter.read();
+        unsigned int val_c = adcCurrent.read();
+        mean += val;
+        mean_c += val_c;
+        n_samples++;
+      }
+      VoltOffset = (uint16_t)(mean/n_samples);  // set offset to mean value
+      CurrOffset = (uint16_t)(mean_c/n_samples);  // set offset to mean value
+      m_Voltage = 0;
+      mW_ActivePower = 0;
+      m_ActiveCurrent = 0;
+    }
+  #else // OPENEVSE_ML
+    unsigned int peak = 0;
+    for(uint32_t start_time = millis(); (millis() - start_time) < VOLTMETER_POLL_INTERVAL; ) {
+      unsigned int val = adcVoltMeter.read();
+      if (val > peak) peak = val;
+    }
+    m_Voltage = ((uint32_t)peak) * ((uint32_t)m_VoltScaleFactor) + m_VoltOffset;
+  #endif // OPENEVSE_ML
+    return m_Voltage;
 }
 #endif // VOLTMETER
 
