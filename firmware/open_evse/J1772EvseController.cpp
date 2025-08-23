@@ -2308,19 +2308,19 @@ uint32_t J1772EVSEController::ReadVoltmeter()
             sample_volt = (long)sample - VoltOffset;
             sample_current = (long)sample_curr - CurrOffset;
             sum += (unsigned long)(sample_volt*sample_volt);
-            sum_power += (long)(sample_volt*m_VoltScaleFactor + m_VoltOffset) * (long)(sample_current*m_CurrentScaleFactor - m_AmmeterCurrentOffset);
+            sum_power += (long long)(sample_volt*m_VoltScaleFactor + m_VoltOffset) * (long long)(sample_current*m_CurrentScaleFactor - m_AmmeterCurrentOffset);
             sample_count++;
             continue;
           case 3:
             // The answer is the square root of the mean of the squares.
             if (sample_count != 0) {
               m_Voltage = (uint32_t)(ulong_sqrt(sum/sample_count))*m_VoltScaleFactor + m_VoltOffset;
-              m_ActiveCurrent = (int32_t)((sum_power/sample_count+(m_Voltage>>1))/m_Voltage);
-              if (m_ActiveCurrent > -100 && m_ActiveCurrent < 10) {
+              mW_ActivePower = (int32_t)((sum_power/sample_count+500)/1000);
+              if (mW_ActivePower < 0) {
                 mW_ActivePower = 0;
                 m_ActiveCurrent = 0;
               } else {
-                mW_ActivePower = (int32_t)((sum_power/sample_count+500)/1000);
+                m_ActiveCurrent = (int32_t)((sum_power/sample_count+(m_Voltage>>1))/m_Voltage);
               }
             } else {
               m_Voltage = 0;
