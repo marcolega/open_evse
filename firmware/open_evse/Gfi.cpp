@@ -79,13 +79,19 @@ uint8_t Gfi::SelfTest()
 
   testInProgress = 1;
   testSuccess = 0;
+  #ifdef OPENEVSE_ML
+    //for westernautomation RCMP20HT-03
+    pinTest.write(1);
+    delay(200);   //delay must be > 150ms
+    pinTest.write(0);
+  #else
   for(int i=0; !testSuccess && (i < GFI_TEST_CYCLES); i++) {
     pinTest.write(1);
     delayMicroseconds(GFI_PULSE_ON_US);
     pinTest.write(0);
     delayMicroseconds(GFI_PULSE_OFF_US);
   }
-
+  #endif
   // wait for GFI pin to clear
   for (i=0;i < 40;i++) {
     WDT_RESET();
